@@ -1,0 +1,5 @@
+Longer hospital stays increase readmission risk
+readmitted_30_days
+0    6.968504
+1    8.164384
+Name: hospital_stay_days, dtype: float64

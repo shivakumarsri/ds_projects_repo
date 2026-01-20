@@ -1,0 +1,20 @@
+data_source:
+  type: csv   
+
+  csv:
+    path: data/raw/health_readmission_dataset.csv
+
+  sql:
+    connection_string:
+    query:
+
+  api:
+    endpoint:
+    timeout:
+
+target_column: readmitted_30_days
+
+drop_columns:
+  - patient_id
+
+processed_data_path: data/processed/processed_data.csv
